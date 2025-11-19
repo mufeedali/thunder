@@ -1,5 +1,4 @@
 let instances = [
-    "anarchist.nexus",
     "ani.social",
     "awful.systems",
     "beehaw.org",
@@ -30,9 +29,7 @@ let instances = [
     "lemmy.zip",
     "lemmygrad.ml",
     "lemy.lol",
-    "literature.cafe",
     "mander.xyz",
-    "midwest.social",
     "pawb.social",
     "piefed.blahaj.zone",
     "piefed.ca",

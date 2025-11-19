@@ -79,7 +79,6 @@
               <category android:name="android.intent.category.BROWSABLE" />
               <data android:scheme="https"/>
               <!--#AUTO_GEN_INSTANCE_LIST_DO_NOT_TOUCH#-->
-              <data android:host="anarchist.nexus" />
               <data android:host="ani.social" />
               <data android:host="awful.systems" />
               <data android:host="beehaw.org" />
@@ -110,9 +109,7 @@
               <data android:host="lemmy.zip" />
               <data android:host="lemmygrad.ml" />
               <data android:host="lemy.lol" />
-              <data android:host="literature.cafe" />
               <data android:host="mander.xyz" />
-              <data android:host="midwest.social" />
               <data android:host="pawb.social" />
               <data android:host="piefed.blahaj.zone" />
               <data android:host="piefed.ca" />
